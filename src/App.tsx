@@ -2,6 +2,7 @@ import { AboutSection } from "./components/sections/AboutSection";
 import { ContactSection } from "./components/sections/ContactSection";
 import { HeroSection } from "./components/sections/HeroSection";
 import { MarqueeSection } from "./components/sections/MarqueeSection";
+import { PortfolioDownloadSection } from "./components/sections/PortfolioDownloadSection";
 import { ProjectsSection } from "./components/sections/ProjectsSection";
 import { ServicesSection } from "./components/sections/ServicesSection";
 
@@ -13,6 +14,7 @@ export default function App() {
       <MarqueeSection />
       <ServicesSection />
       <ProjectsSection />
+      <PortfolioDownloadSection />
       <ContactSection />
     </main>
   );

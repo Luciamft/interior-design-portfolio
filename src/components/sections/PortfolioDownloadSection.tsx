@@ -1,14 +1,15 @@
 import { Download, FileText } from "lucide-react";
+import { publicUrl } from "../../data/assets";
 import { FadeIn } from "../ui/FadeIn";
 
 const catalogHighlights = [
   {
     label: "Selección de proyectos",
-    text: "Una selección de proyectos con grandes superficies, retail e interiorismo cultural.",
+    text: "Proyectos de interiorismo, decoración y concepto con inteligencia artificial.",
   },
   {
-    label: "Servicios y enfoque",
-    text: "El documento resume mi manera de abordar el espacio, desde el concepto hasta la implantación y el detalle.",
+    label: "Perfil y competencias",
+    text: "Mi trayectoria, mis competencias técnicas y las herramientas digitales con las que trabajo.",
   },
   {
     label: "Versión descargable",
@@ -29,7 +30,7 @@ export function PortfolioDownloadSection() {
               </h2>
             </div>
             <p className="max-w-md text-sm font-light leading-[1.8] text-[#171713]/62 xl:justify-self-end">
-              Si prefieres verlo en un solo documento, aquí puedes descargar una versión en PDF con una selección de proyectos, servicios y enfoque creativo.
+              Si prefieres verlo en un solo documento, aquí puedes descargar una versión en PDF con una selección de proyectos, mi trayectoria y mis competencias.
             </p>
           </div>
         </FadeIn>
@@ -49,7 +50,7 @@ export function PortfolioDownloadSection() {
 
               <div className="mt-10 flex flex-wrap items-center gap-4">
                 <a
-                  href="/lucia-martin-de-fuentes-portfolio.pdf"
+                  href={publicUrl("lucia-martin-de-fuentes-portfolio.pdf")}
                   download
                   className="group inline-flex min-w-[290px] items-center justify-between gap-6 rounded-full bg-[#171713] px-7 py-4 text-[#ebe7df] transition-colors duration-300 hover:bg-[#711f2b]"
                 >
