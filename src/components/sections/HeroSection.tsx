@@ -31,7 +31,7 @@ export function HeroSection() {
             <a className="nav-link" href="#projects">Proyectos</a>
             <a className="nav-link" href="#contact">Contacto</a>
           </div>
-          <span className="hidden text-[#171713]/50 md:block">Madrid · 2026</span>
+          <span className="hidden text-[#171713]/50 md:block">Madrid · {new Date().getFullYear()}</span>
         </nav>
       </FadeIn>
 
