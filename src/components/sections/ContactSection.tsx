@@ -7,7 +7,7 @@ export function ContactSection() {
       <div className="mx-auto max-w-[1400px]">
         <FadeIn>
           <p className="mb-8 text-[10px] uppercase tracking-[.22em] text-[#ebe7df]/60 sm:text-xs">06 — El próximo proyecto</p>
-          <a href="mailto:luciamartinfuentes@hotmail.com" className="contact-hero group block border-y border-[#ebe7df]/25 py-10 md:py-16">
+          <a href="mailto:luciamartinfuentes@gmail.com" className="contact-hero group block border-y border-[#ebe7df]/25 py-10 md:py-16">
             <span className="flex items-center justify-between gap-5">
               <span className="display-serif text-[clamp(3.4rem,8.5vw,8.5rem)] font-medium leading-[.8] tracking-[-.055em]">Hablemos de tu próximo espacio.</span>
               <span className="grid size-14 shrink-0 place-items-center rounded-full border border-[#ebe7df]/50 transition-all duration-500 group-hover:rotate-45 group-hover:bg-[#ebe7df] group-hover:text-[#711f2b] sm:size-20">
@@ -30,7 +30,7 @@ export function ContactSection() {
             </p>
           </div>
           <div className="flex gap-6 md:justify-self-end">
-            <a href="mailto:luciamartinfuentes@hotmail.com" className="footer-link"><Mail className="size-4" /> Correo</a>
+            <a href="mailto:luciamartinfuentes@gmail.com" className="footer-link"><Mail className="size-4" /> Correo</a>
             <a href="https://instagram.com/" target="_blank" rel="noreferrer" className="footer-link"><AtSign className="size-4" /> Instagram</a>
           </div>
         </div>

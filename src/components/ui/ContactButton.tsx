@@ -8,7 +8,7 @@ type ContactButtonProps = {
 export function ContactButton({ label = "Contactar", className = "" }: ContactButtonProps) {
   return (
     <a
-      href="mailto:luciamartinfuentes@hotmail.com"
+      href="mailto:luciamartinfuentes@gmail.com"
       aria-label="Contactar con Lucía para hablar de un proyecto de interiorismo"
       className={`contact-button group inline-flex items-center gap-4 ${className}`}
     >
